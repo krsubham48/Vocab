@@ -4,17 +4,16 @@ Copy each block into App Store Connect. Edit freely; keep within the limit shown
 
 ## Name (30)
 
-Store names must be unique, and App Store Connect tells you if one is taken.
-Try these in order. The name under the app icon stays "Vocab".
+Registered in App Store Connect. The name under the app icon stays "Vocab".
 
-1. `Vocab: Learn English Words`
-2. `Vocab: One Word at a Time`
-3. `Vocab: Daily Word Builder`
+```text
+Vocab: Daily Word Builder
+```
 
 ## Subtitle (30)
 
 ```text
-Build vocabulary word by word
+Learn English with flashcards
 ```
 
 ## Promotional text (170)
@@ -26,7 +25,7 @@ More than 1,300 words, each with pronunciation, meaning and an example. Learn, r
 ## Keywords (100)
 
 ```text
-flashcards,pronunciation,meaning,dictionary,revise,speaking,writing,reading,improve,study,exam
+vocabulary,pronunciation,meaning,dictionary,revise,reading,writing,study,exam,improve,speaking
 ```
 
 ## Description (4000)
@@ -58,6 +57,7 @@ SIMPLE AND PRIVATE
 | Primary category | Education |
 | Secondary category | Reference |
 | Price | Free |
+| Availability | All countries except China mainland, which needs extra filings |
 | Support URL | `https://krsubham48.github.io/Vocab/support.html` |
 | Privacy Policy URL | `https://krsubham48.github.io/Vocab/privacy.html` |
 | Copyright | `2026` followed by your legal name |
